@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP/SL/Trailing-schema per Trade Type</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.5;
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 20px;
+      }
+      h1 {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      h2 {
+        color: #2F5597;
+        margin-top: 24px;
+      }
+      ul {
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>TP/SL/Trailing-schema per Trade Type</h1>
+    <h2>Long trade</h2>
+    <ul>
+      <li>Take Profit (TP) boven de instapprijs.</li>
+      <li>Stop Loss (SL) onder de instapprijs.</li>
+      <li>Trailing stop schuift mee omhoog naarmate de koers stijgt om winst te beschermen.</li>
+    </ul>
+
+    <h2>Short trade</h2>
+    <ul>
+      <li>Take Profit (TP) onder de instapprijs.</li>
+      <li>Stop Loss (SL) boven de instapprijs.</li>
+      <li>Trailing stop schuift mee omlaag naarmate de koers daalt om winst te beschermen.</li>
+    </ul>
+
+    <h2>Scalp trade</h2>
+    <ul>
+      <li>Kleine, snelle targets van ongeveer 0,5% tot 1%.</li>
+      <li>Strakke stop-loss tussen 0,2% en 0,5%.</li>
+      <li>Trailing stop is vaak overbodig gezien de korte looptijd.</li>
+    </ul>
+
+    <h2>Swing trade</h2>
+    <ul>
+      <li>Grotere winstdoelen (2% tot 10%).</li>
+      <li>Ruimere stop-loss (1% tot 3%).</li>
+      <li>Trailing stop van 0,5% tot 1% om winsten te laten doorlopen.</li>
+    </ul>
+
+    <h2>Breakout trade</h2>
+    <ul>
+      <li>Take Profit op het eerstvolgende sterke steunniveau of weerstandsniveau.</li>
+      <li>Stop-loss net onder (bij long) of boven (bij short) het uitbraakniveau.</li>
+      <li>Trailing stop van ongeveer 0,3% tot 0,5% om winsten veilig te stellen als de uitbraak slaagt.</li>
+    </ul>
+
+    <h2>High leverage trade</h2>
+    <ul>
+      <li>Kleine winstdoelen van 0,5% tot 2%.</li>
+      <li>Strakke stop-loss van 0,3% tot 1%.</li>
+      <li>Trailing stop van 0,1% tot 0,3%.</li>
+      <li>Zorg altijd voor een OCO-order (One-Cancels-the-Other) voor risicobeheer.</li>
+    </ul>
+  </body>
+</html>
